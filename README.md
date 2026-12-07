@@ -1,6 +1,6 @@
 # Occupancy with two surveys and low detection
 
-I am Bobbie J Suarez, a quantitative ecologist at the University of Hawaiʻi at Hilo. Reef-fish diver surveys often visit a site twice. I wanted to know whether an occupancy model can still recover the fraction of sites that are truly occupied when detection is low and two passes are all the replication there is.
+Reef-fish diver surveys often visit a site twice. I wanted to know whether an occupancy model can still recover the fraction of sites that are truly occupied when detection is low and two passes are all the replication there is.
 
 Every detection history in this repository is simulated. The files in `data/` are survey design tables. Each row is a stratum name, a site count, and an area. There are no site coordinates and no observations in those files. I use the site counts only, to set how many sites the simulation draws.
 
